@@ -251,11 +251,7 @@ print(result)
 
 # With custom options
 result = image_to_braille(
-    path="image.png",
-    width=80,
-    threshold=60,
-    color=True,
-    contrast=1.2
+    path="image.png", width=80, threshold=60, color=True, contrast=1.2
 )
 print(result)
 ```
@@ -273,6 +269,7 @@ with open("image.png", "rb") as f:
 
 # From URL (using requests)
 import requests
+
 response = requests.get("https://example.com/image.png")
 result = image_to_braille(path=response.content)
 ```
@@ -286,6 +283,7 @@ from fastapi import FastAPI, UploadFile
 from artty import image_to_braille
 
 app = FastAPI()
+
 
 @app.post("/convert")
 async def convert_image(file: UploadFile):

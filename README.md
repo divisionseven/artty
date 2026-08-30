@@ -468,15 +468,15 @@ from artty import image_to_braille
 
 # Full example showing all parameters
 result = image_to_braille(
-    path="logo.png",        # Path to the input image file (supports PNG, JPEG, etc.)
-    width=100,              # Output width in braille characters (10-500, default: 100)
-    threshold=50,           # Brightness cutoff (0-255, default: 50) - lower = more dots
-    contrast=1.0,           # Contrast multiplier (1.0 = unchanged, >1 = more contrast)
-    sharpness=1.0,          # Sharpness multiplier (1.0 = unchanged, >1 = sharper edges)
-    crop_padding=30,        # Padding pixels around image content before processing
-    color=True,             # Enable 24-bit ANSI color output (True = color, False = plain text)
-    bg_color=None,          # Background color as (R, G, B) tuple, or None for auto-detection
-    color_boost=1.2,        # Color brightness multiplier (default: 1.2)
+    path="logo.png",  # Path to the input image file (supports PNG, JPEG, etc.)
+    width=100,  # Output width in braille characters (10-500, default: 100)
+    threshold=50,  # Brightness cutoff (0-255, default: 50) - lower = more dots
+    contrast=1.0,  # Contrast multiplier (1.0 = unchanged, >1 = more contrast)
+    sharpness=1.0,  # Sharpness multiplier (1.0 = unchanged, >1 = sharper edges)
+    crop_padding=30,  # Padding pixels around image content before processing
+    color=True,  # Enable 24-bit ANSI color output (True = color, False = plain text)
+    bg_color=None,  # Background color as (R, G, B) tuple, or None for auto-detection
+    color_boost=1.2,  # Color brightness multiplier (default: 1.2)
 )
 print(result)
 ```
@@ -548,6 +548,7 @@ with open("photo.jpg", "rb") as f:
 
 result = image_to_braille(path=image_data)
 print(result)
+
 
 # For web frameworks (FastAPI, Flask, etc.)
 async def process_upload(upload):

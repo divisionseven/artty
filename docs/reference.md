@@ -163,6 +163,7 @@ Controls whether the result is displayed in the terminal. Use `--no-preview` whe
 ```python
 from artty.converter import image_to_braille
 
+
 def image_to_braille(
     path: str,
     width: int,
@@ -224,6 +225,7 @@ print(result)
 
 ```python
 from artty.converter import convert_image
+
 
 def convert_image(
     path: str,

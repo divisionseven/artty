@@ -76,7 +76,7 @@ The target Braille resolution is calculated based on the desired character width
 ```python
 aspect = img_gray.height / img_gray.width
 char_height = int(width * aspect * 0.5)
-px_width = width * 2       # 2 pixels per Braille char horizontally
+px_width = width * 2  # 2 pixels per Braille char horizontally
 px_height = char_height * 4  # 4 pixels per Braille char vertically
 ```
 
