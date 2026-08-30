@@ -574,6 +574,21 @@ Contributions are welcome! Please review our [contributing guidelines][contribut
 
 ---
 
+## arTTY Sponsors
+
+[![GitHub Sponsors][gh-sponsors-badge-icon]][gh-sponsors-badge-link]
+[![BuyMeACoffee][buymeacoffee-badge-icon]][buymeacoffee-badge-link]
+
+> [!NOTE]
+> arTTY is free and open-source software, built and maintained independently.
+> If the tool provides value to your workflow or organization, please consider supporting
+> its continued development, and starring the project to help others find it as well.
+>
+> Your support helps fund ongoing maintenance, feature development, and infrastructure
+> costs — keeping the project available to everyone at no cost. Thank you.
+
+---
+
 ## Acknowledgements
 
 - [Pillow][pillow-link] — Primary image processing library
@@ -587,21 +602,26 @@ Distributed under the MIT License. See [LICENSE][license-link] for more informat
 
 ---
 
-**Last updated:** 2026-05-12
+**Last updated:** 2026-08-30
 
 <!-- Badge Links -->
-[python-badge-icon]: https://img.shields.io/pypi/pyversions/artty?logo=python&style=plastic&color=black&logoColor=white&label=Python
+[python-badge-icon]: https://img.shields.io/pypi/pyversions/artty?logo=python&color=black&logoColor=white&label=Python
 [python-badge-link]: https://www.python.org/
-[license-badge-icon]: https://img.shields.io/badge/license-MIT-blue?style=plastic&logo=open-source-initiative&color=black&logoColor=white&label=License
+[license-badge-icon]: https://img.shields.io/badge/license-MIT-blue?logo=open-source-initiative&color=black&logoColor=white&label=License
 [license-badge-link]: https://opensource.org/licenses/MIT
-[codecov-badge-icon]: https://img.shields.io/codecov/c/github/divisionseven/artty?logo=codecov&style=plastic&color=black&logoColor=white&label=Codecov
+[codecov-badge-icon]: https://img.shields.io/codecov/c/github/divisionseven/artty?logo=codecov&color=black&logoColor=white&label=Codecov
 [codecov-badge-link]: https://app.codecov.io/gh/divisionseven/artty
-[ci-badge-icon]: https://img.shields.io/github/actions/workflow/status/divisionseven/artty/ci.yml?branch=main&logo=github&style=plastic&color=black&logoColor=white&label=Build
+[ci-badge-icon]: https://img.shields.io/github/actions/workflow/status/divisionseven/artty/ci.yml?branch=main&logo=github&color=black&logoColor=white&label=Build
 [ci-badge-link]: https://github.com/divisionseven/artty/actions/workflows/ci.yml
 
-[pypi-version-badge-icon]: https://img.shields.io/pypi/v/artty?style=plastic&color=black&logo=pypi&logoColor=white&label=PyPI%20Version
-[pypi-downloads-badge-icon]: https://img.shields.io/pepy/dt/artty?style=plastic&logo=pypi&logoColor=white&label=PyPI%20Downloads&color=black
+[pypi-version-badge-icon]: https://img.shields.io/pypi/v/artty?color=black&logo=pypi&logoColor=white&label=PyPI%20Version
+[pypi-downloads-badge-icon]: https://img.shields.io/pepy/dt/artty?logo=pypi&logoColor=white&label=PyPI%20Downloads&color=black
 [pypi-badge-link]: https://pypi.org/project/artty/
+
+[gh-sponsors-badge-icon]: https://img.shields.io/badge/GitHub%20Sponsors-Donate-green?logo=githubsponsors
+[buymeacoffee-badge-icon]: https://img.shields.io/badge/BuyMeACoffee-Donate-green?logo=buymeacoffee
+[gh-sponsors-badge-link]: https://github.com/sponsors/divisionseven
+[buymeacoffee-badge-link]: https://buymeacoffee.com/divisionseven
 
 <!-- Documentation Links -->
 [docs-index-link]: docs/index.md
